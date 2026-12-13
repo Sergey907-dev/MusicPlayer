@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/imageCover"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_thumb"
+        android:contentDescription="@string/cover"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textTitle"
+            style="@style/Text.Item" />
+
+        <TextView
+            android:id="@+id/textArtist"
+            style="@style/Text.Secondary" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/buttonStar"
+        style="@style/IconButton"
+        android:contentDescription="@string/remove_favorite"
+        android:src="@drawable/ic_star_filled" />
+</LinearLayout>

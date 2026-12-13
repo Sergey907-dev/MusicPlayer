@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/ScreenRoot">
+
+    <LinearLayout
+        style="@style/ScreenContent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/buttonBack"
+                style="@style/RoundButton"
+                android:contentDescription="@string/go_back"
+                android:src="@drawable/ic_arrow_back" />
+
+            <TextView
+                style="@style/Text.Header"
+                android:layout_width="0dp"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/history_title" />
+
+            <!-- Очистить историю -->
+            <ImageButton
+                android:id="@+id/buttonClear"
+                style="@style/RoundButton"
+                android:contentDescription="@string/clear_history"
+                android:src="@drawable/ic_delete" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textEmpty"
+            style="@style/Text.Secondary"
+            android:layout_width="match_parent"
+            android:layout_marginTop="48dp"
+            android:gravity="center"
+            android:text="@string/history_empty"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:id="@+id/listContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

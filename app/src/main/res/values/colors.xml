@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_bar">#2E241C</color>
+    <color name="background">#0F0D0C</color>
+    <color name="surface">#2B2622</color>
+    <color name="primary">#C9A27A</color>
+    <color name="accent">#FFB74D</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A89F96</color>
+    <color name="button_fill">#33FFFFFF</color>
+    <color name="seek_background">#4DFFFFFF</color>
+</resources>

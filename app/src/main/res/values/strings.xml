@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Музыкальный плеер</string>
+
+    <!-- Главный экран -->
+    <string name="about_author">Об авторе</string>
+    <string name="cover">Обложка трека</string>
+    <string name="now_playing">♪ Сейчас играет</string>
+    <string name="play">Играть</string>
+    <string name="pause">Пауза</string>
+    <string name="previous">Предыдущий трек</string>
+    <string name="next">Следующий трек</string>
+    <string name="repeat_on">Повтор: вкл</string>
+    <string name="repeat_off">Повтор: выкл</string>
+    <string name="time_format" translatable="false">%1$d:%2$02d</string>
+
+    <!-- Треки -->
+    <string name="track_morning">Damage Me Softly</string>
+    <string name="track_walk">Sinta</string>
+    <string name="track_stars">Undisturbed</string>
+    <string name="artist_name">Uzer</string>
+
+    <!-- Экран автора: замените ФИО и номер группы на свои -->
+    <string name="author_photo">Фотография студента</string>
+    <string name="author_info">Индивидуальный проект на тему «Музыкальный плеер» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовил студент Сидоров Сергей группы 403-ИС-23 </string>
+    <string name="back">Назад</string>
+
+    <!-- Избранное -->
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">Здесь пока пусто. Нажмите на звёздочку у песни, чтобы добавить её сюда.</string>
+    <string name="add_favorite">Добавить в избранное</string>
+    <string name="remove_favorite">Убрать из избранного</string>
+    <string name="open_favorites">Открыть избранное</string>
+    <string name="go_back">Вернуться назад</string>
+
+    <!-- Меню и новые экраны -->
+    <string name="menu_more">Меню</string>
+    <string name="all_songs_title">Все песни</string>
+    <string name="history_title">Недавно прослушанное</string>
+    <string name="history_empty">Вы пока ничего не слушали. Включите песню, и она появится здесь.</string>
+    <string name="clear_history">Очистить историю</string>
+    <string name="settings_title">Настройки</string>
+    <string name="setting_autoplay">Переходить к следующей песне</string>
+    <string name="setting_repeat">Включать повтор при запуске</string>
+    <string name="setting_sleep_timer">Таймер сна</string>
+    <string name="sleep_off">Выключен</string>
+    <string name="sleep_5">5 минут</string>
+    <string name="sleep_15">15 минут</string>
+    <string name="sleep_30">30 минут</string>
+    <string name="sleep_60">60 минут</string>
+    <string name="sleep_status_off">Таймер выключен</string>
+    <string name="sleep_status_on">Музыка остановится примерно через %1$d мин.</string>
+    <string name="sleep_fired">Таймер сна: музыка остановлена</string>
+</resources>
+
+
+

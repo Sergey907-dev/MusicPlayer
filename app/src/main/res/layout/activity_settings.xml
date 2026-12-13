@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/ScreenRoot">
+
+    <LinearLayout
+        style="@style/ScreenContent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/buttonBack"
+                style="@style/RoundButton"
+                android:contentDescription="@string/go_back"
+                android:src="@drawable/ic_arrow_back" />
+
+            <TextView
+                style="@style/Text.Header"
+                android:layout_marginStart="16dp"
+                android:text="@string/settings_title" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Воспроизведение -->
+                <LinearLayout style="@style/SettingsCard">
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/switchAutoplay"
+                        style="@style/SettingSwitch"
+                        android:text="@string/setting_autoplay" />
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/switchRepeat"
+                        style="@style/SettingSwitch"
+                        android:text="@string/setting_repeat" />
+                </LinearLayout>
+
+                <!-- Таймер сна -->
+                <LinearLayout style="@style/SettingsCard">
+
+                    <TextView
+                        style="@style/Text.Section"
+                        android:text="@string/setting_sleep_timer" />
+
+                    <RadioGroup
+                        android:id="@+id/radioGroupTimer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="vertical">
+
+                        <RadioButton
+                            android:id="@+id/radioOff"
+                            style="@style/SettingRadio"
+                            android:text="@string/sleep_off" />
+
+                        <RadioButton
+                            android:id="@+id/radio5"
+                            style="@style/SettingRadio"
+                            android:text="@string/sleep_5" />
+
+                        <RadioButton
+                            android:id="@+id/radio15"
+                            style="@style/SettingRadio"
+                            android:text="@string/sleep_15" />
+
+                        <RadioButton
+                            android:id="@+id/radio30"
+                            style="@style/SettingRadio"
+                            android:text="@string/sleep_30" />
+
+                        <RadioButton
+                            android:id="@+id/radio60"
+                            style="@style/SettingRadio"
+                            android:text="@string/sleep_60" />
+                    </RadioGroup>
+
+                    <TextView
+                        android:id="@+id/textSleepStatus"
+                        style="@style/Text.Secondary"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

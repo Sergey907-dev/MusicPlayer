@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/ScreenRoot">
+
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/ScreenContent">
+
+        <TextView
+            android:id="@+id/textHeader"
+            style="@style/Text.Header"
+            android:layout_width="0dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/app_name"
+            app:layout_constraintBottom_toBottomOf="@id/buttonAbout"
+            app:layout_constraintEnd_toStartOf="@id/buttonAbout"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/buttonAbout" />
+
+        <ImageButton
+            android:id="@+id/buttonAbout"
+            style="@style/RoundButton"
+            android:layout_marginEnd="8dp"
+            android:contentDescription="@string/about_author"
+            android:src="@drawable/ic_info"
+            app:layout_constraintEnd_toStartOf="@id/buttonMenu"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Меню: все песни, недавно прослушанное, настройки -->
+        <ImageButton
+            android:id="@+id/buttonMenu"
+            style="@style/RoundButton"
+            android:contentDescription="@string/menu_more"
+            android:src="@drawable/ic_more"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Обложка: закруглённые углы даёт фон bg_cover, а обрезку картинки по ним включает код -->
+        <ImageView
+            android:id="@+id/imageCover"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_cover"
+            android:contentDescription="@string/cover"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toTopOf="@id/textStatus"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/buttonAbout" />
+
+        <TextView
+            android:id="@+id/textStatus"
+            style="@style/Text.Status"
+            android:layout_marginBottom="4dp"
+            android:text="@string/now_playing"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toTopOf="@id/textTitle"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/textTitle"
+            style="@style/Text.Title"
+            android:layout_width="0dp"
+            app:layout_constraintBottom_toTopOf="@id/textArtist"
+            app:layout_constraintEnd_toStartOf="@id/buttonStar"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/textArtist"
+            style="@style/Text.Secondary"
+            android:layout_width="0dp"
+            android:layout_marginBottom="24dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            app:layout_constraintBottom_toTopOf="@id/seekBar"
+            app:layout_constraintEnd_toStartOf="@id/buttonStar"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Звёздочка «Избранное» -->
+        <ImageButton
+            android:id="@+id/buttonStar"
+            style="@style/IconButton"
+            android:contentDescription="@string/add_favorite"
+            android:src="@drawable/ic_star"
+            app:layout_constraintBottom_toBottomOf="@id/textArtist"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/textTitle" />
+
+        <SeekBar
+            android:id="@+id/seekBar"
+            style="@style/PlayerSeekBar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toTopOf="@id/textCurrentTime"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/textCurrentTime"
+            style="@style/Text.Secondary"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintBottom_toTopOf="@id/layoutControls"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/textTotalTime"
+            style="@style/Text.Secondary"
+            android:layout_marginEnd="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/textCurrentTime" />
+
+        <!-- Нижний ряд: повтор, назад, play/пауза, вперёд, избранное -->
+        <LinearLayout
+            android:id="@+id/layoutControls"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageButton
+                android:id="@+id/buttonRepeat"
+                style="@style/IconButton"
+                android:contentDescription="@string/repeat_off"
+                android:src="@drawable/ic_repeat" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/buttonPrevious"
+                style="@style/IconButton"
+                android:contentDescription="@string/previous"
+                android:src="@drawable/ic_previous" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/buttonPlay"
+                style="@style/PlayButton"
+                android:contentDescription="@string/play"
+                android:src="@drawable/ic_play" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/buttonNext"
+                style="@style/IconButton"
+                android:contentDescription="@string/next"
+                android:src="@drawable/ic_next" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/buttonFavorites"
+                style="@style/IconButton"
+                android:contentDescription="@string/open_favorites"
+                android:src="@drawable/ic_queue" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
